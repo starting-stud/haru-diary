@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#FAF3DC"/>
+  <rect width="512" height="512" rx="100" fill="#5E3F8C" opacity="0.12"/>
+  <!-- 노란 원형 배경 -->
+  <circle cx="256" cy="220" r="140" fill="#FFE5B4" stroke="#E8845A" stroke-width="12"/>
+  <!-- 꽃 이모지 스타일 -->
+  <text x="256" y="270" font-size="160" text-anchor="middle" font-family="Apple Color Emoji,Segoe UI Emoji,sans-serif">🌼</text>
+  <!-- 하루 텍스트 -->
+  <text x="256" y="400" font-size="72" font-weight="900" text-anchor="middle"
+        font-family="'Gaegu',sans-serif" fill="#5E3F8C">하루</text>
+  <text x="256" y="470" font-size="42" font-weight="700" text-anchor="middle"
+        font-family="'Gaegu',sans-serif" fill="#8B735B">그림일기</text>
+</svg>
